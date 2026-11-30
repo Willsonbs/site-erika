@@ -25,7 +25,7 @@ export default function FAQ() {
     },
     {
       question: 'Qual é o valor da consulta?',
-      answer: 'Os valores das consultas variam de acordo com o tipo de atendimento (presencial ou online). Entre em contato via WhatsApp para conhecer os valores atuais e as formas de pagamento disponíveis.',
+      answer: 'O valor da consulta é o mesmo para atendimento presencial ou online. Entre em contato via WhatsApp para conhecer o valor atual e as formas de pagamento disponíveis.',
     },
     {
       question: 'Vocês aceitam convênio?',
